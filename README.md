@@ -60,8 +60,8 @@ What it does not measure: general answer quality and trading returns. Samples ar
 
 ```mermaid
 flowchart LR
-  T["Task<br/>fixed prompt + tool rules"] --> A["3 fresh attempts<br/>model + read-only Gina tools"]
-  A --> G["Deterministic grader<br/>tools · arguments · restrictions · completion"]
+  T["Task<br/>fixed prompt + tool rules"] --> A["3 fresh attempts<br/>read-only Gina tools"]
+  A --> G["Deterministic grader<br/>every check must pass"]
   G --> S["Score<br/>passes ÷ planned trials"]
   A --> E["Transcript + run record"]
   S --> L["Leaderboard"]
