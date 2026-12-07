@@ -92,7 +92,7 @@ Scores link back to the recorded attempts, so you can read what a model actually
     </td>
     <td width="50%">
       <a href="https://evals.askgina.ai/#/models"><img src=".github/assets/model-profile.png" alt="Model profile with overall success, average time, estimated cost and success by category."></a>
-      <p align="center"><sub><b>Model profiles.</b> Category scores, time, cost and results by reasoning level.</sub></p>
+      <p align="center"><sub><b>Model profiles.</b> Category scores, average time and estimated cost for each recorded setting.</sub></p>
     </td>
   </tr>
 </table>
